@@ -1,0 +1,61 @@
+# Romo7 — full site text
+
+Romo7 is an independent studio for Persian AI testing, evidence-led research, and short-form video. Tagline: "Curious by nature. Useful on purpose." Homepages: English at https://romo7.tech/en/ and Persian at https://romo7.tech/fa/.
+
+## About
+
+Romo7 helps brands and curious people say one clear thing, and prove it. The method: start with a specific question, make the test repeatable, leave room to be wrong — separate observations from assumptions and update the answer when the evidence changes.
+
+## Services
+
+### 1. Creative AI Ad — from $120
+A 10–15 second vertical ad for your product. One strong concept, cinematic AI footage, your real logo, clearly labelled as AI-made.
+
+### 2. Research Sprint — $75 fixed pilot
+One focused question, answered with traceable sources and practical next steps. No meeting required. The fixed $75 pilot includes a source-linked brief, evidence table and practical recommendations; target turnaround is 48 hours after written scope/payment agreement.
+
+### 3. Persian AI QA — from $79 pilot
+Does your chatbot actually understand Persian? Structured test cases, severity ratings and a written retest. Proof: PAIB — Persian AI Benchmark, 48 benchmark cases testing whether AI agents actually understand Persian — integrity, injection, permissions, evidence. Results: https://github.com/Romohub/paib/blob/main/RESULTS.md. Full page: https://romo7.tech/en/ai-qa.html.
+
+### 4. Short-form video — from $60
+Explain it in under a minute. Script, motion graphics and captions — built around one idea that lands.
+
+### 5. Editing & localization — from $50
+Persian ↔ English, edited for humans — not translated by a machine and left unchecked.
+
+### 6. AI Clipping for Web3 Creators — Pilot $100 · Pack $300 · Monthly $600
+Your long-form video, cut into short clips people actually watch. Hook in the first two seconds, burned-in captions, punch-in zoom on the payoff — from trading lives, crypto podcasts and Spaces. Pilot: 4 clips in 48 hours. Pack: 12 clips. Monthly: 12 clips a month, priority queue. Every clip carries its source credit; nothing is published without the client's approval of that clip. Full page: https://romo7.tech/en/collaborate.html.
+
+Starting prices are proposals for the net service fee, not accepted orders. Availability, scope, deadline, fees and lawful payment eligibility are confirmed individually. This site does not collect payment.
+
+## Products
+
+### AI Tools Prompt Pack — $12 launch until 15 Dec 2026, regular $19
+60 ready-to-use prompts, as a PDF and a plain text file, organized by task — video, image, writing, music, presentation, coding and automation. Built from Romo7's own tested AI-tool picks (CapCut AI, Canva AI, ChatGPT, Suno AI, Gamma AI and more). No income claims, no hype — just the prompts that work.
+
+How to buy:
+1. Pay $12 in crypto — send USDC or USDT on Base or Polygon to 0x31297b9a25e93C9C885c7Eb4d6dfd8Ae8EBa155f, or on Solana to 3CYvFFZiDnJkEsM2pRi8nBWRFSrow1TRWmoGTWHkVg71.
+2. Send the payment receipt by DM on X (https://x.com/Romo7X) or Telegram (https://t.me/Romo7_base).
+3. The pack (PDF + TXT) is sent manually. No account, no download link — delivery is manual. This site does not collect payment and there is no escrow; no income or sales promises.
+
+## Work
+
+- Beton Machine (https://betonmachine.co): trilingual corporate website (Persian, English, Arabic) for a concrete-machinery maker. Design, content, build. Client project, 2026.
+- Romo7AI (https://www.youtube.com/@Romo7AI): daily short videos on practical AI workflows, on YouTube, TikTok and Instagram. Ongoing.
+- Best AI Tool for Every Task — papercraft stop-motion film (https://www.tiktok.com/@romo7ai/video/7713969567910956310): a 36-second papercraft stop-motion film — a paper character in a red cap, five tasks, five AI tools (video, image, writing, music, slides). 588 views on TikTok. YouTube Short: https://youtu.be/ElTUdJC-3oI.
+- PAIB — Persian AI Benchmark (https://romo7.tech/en/ai-qa.html#contact): 48 benchmark cases testing whether AI agents actually understand Persian.
+- Daftar: a private-first way to keep small pieces of a life — notes, voice, photos and the things you may want to find again. In progress.
+- Podify: playing with the distance between a page and a listening experience, with multilingual and Persian use in mind. Experiment.
+
+## Research
+
+- AI Agents Need Memory That Survives the Session — https://romo7.tech/en/research/persistent-ai-memory-lighthouse.html
+- Where Uniswap Fees Really Go — https://romo7.tech/en/uniswap-fees-research-2026.html (Persian: https://romo7.tech/fa/uniswap-fees-research-2026.html)
+- Research Sprint Sample — Persistent AI Memory — https://romo7.tech/en/work/research-sprint-sample.html (Persian: https://romo7.tech/fa/work/research-sprint-sample.html)
+- Research Notes — https://romo7.tech/en/notes.html
+- Projects — https://romo7.tech/en/projects.html
+
+## Contact
+
+Work with Romo7: https://romo7.tech/en/collaborate.html (Persian: https://romo7.tech/fa/collaborate.html).
+X: https://x.com/Romo7X — Telegram: https://t.me/Romo7_base — GitHub: https://github.com/Romohub — YouTube: https://www.youtube.com/@Romo7AI.

@@ -2,18 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://romo7.tech/en/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://romo7.tech/</loc>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://romo7.tech/en/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://romo7.tech/fa/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/" />
+  </url>
+  <url>
+    <loc>https://romo7.tech/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romo7.tech/en/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://romo7.tech/fa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/" />
   </url>
   <url>
     <loc>https://romo7.tech/fa/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://romo7.tech/en/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://romo7.tech/fa/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/" />
   </url>
 
   <url>
@@ -48,14 +55,14 @@
 
   <url>
     <loc>https://romo7.tech/en/collaborate.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://romo7.tech/en/collaborate.html" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://romo7.tech/fa/collaborate.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/en/collaborate.html" />
   </url>
   <url>
     <loc>https://romo7.tech/fa/collaborate.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://romo7.tech/en/collaborate.html" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://romo7.tech/fa/collaborate.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/en/collaborate.html" />

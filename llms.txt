@@ -1,0 +1,42 @@
+# Romo7
+
+> Romo7 is an independent studio for Persian AI testing, evidence-led research, and short-form video. Services: AI ads, research sprints, Persian AI QA, short-form video, editing and localization, and AI clipping for Web3 creators. Products: the AI Tools Prompt Pack. Tested picks, real prices, no hype.
+
+## About
+
+- [Romo7 — English home](https://romo7.tech/en/): independent studio for Persian AI testing, evidence-led research, small tools and ideas worth trying.
+- [Romo7 — Persian home](https://romo7.tech/fa/): تبلیغ با هوش مصنوعی، پژوهش مستند، ارزیابی چت‌بات و ایجنت فارسی و ویدیوی کوتاه.
+
+## Services
+
+- [AI Clipping for Web3 Creators](https://romo7.tech/en/collaborate.html): long-form video cut into short clips people actually watch — hook in the first two seconds, burned-in captions, zoom on the payoff. Pilot $100 (4 clips, 48 hours) · Pack $300 (12 clips) · Monthly $600 (12 clips a month, priority queue).
+- [Creative AI Ad](https://romo7.tech/en/collaborate.html): a 10–15 second vertical ad for your product. From $120.
+- [Research Sprint](https://romo7.tech/en/collaborate.html): one focused question, answered with traceable sources and practical next steps. $75 fixed pilot.
+- [Persian AI QA](https://romo7.tech/en/ai-qa.html): structured testing of Persian chatbots and RAG systems, with severity ratings and a written retest. From $79 pilot. Proof: PAIB — Persian AI Benchmark, 48 benchmark cases.
+- [Short-form video](https://romo7.tech/en/collaborate.html): explain it in under a minute — script, motion graphics and captions. From $60.
+- [Editing & localization](https://romo7.tech/en/collaborate.html): Persian ↔ English, edited for humans. From $50.
+
+## Products
+
+- [AI Tools Prompt Pack](https://romo7.tech/en/collaborate.html#products): 60 ready-to-use prompts as a PDF and a plain text file, organized by task — video, image, writing, music, presentation, coding and automation. $12 launch price until 15 Dec 2026, regular $19. Pay with USDC or USDT on Base, Polygon or Solana, send the receipt by DM on X or Telegram, and the files are sent manually.
+
+## Work
+
+- [Best AI Tool for Every Task — papercraft stop-motion film](https://www.tiktok.com/@romo7ai/video/7713969567910956310): a 36-second papercraft stop-motion film — a paper character in a red cap, five tasks, five AI tools. 588 views on TikTok. [YouTube Short](https://youtu.be/ElTUdJC-3oI).
+- [Romo7AI on YouTube](https://www.youtube.com/@Romo7AI): daily short videos on practical AI workflows, on YouTube, TikTok and Instagram.
+- [Beton Machine](https://betonmachine.co): trilingual corporate website (Persian, English, Arabic) for a concrete-machinery maker.
+
+## Research
+
+- [AI Agents Need Memory That Survives the Session](https://romo7.tech/en/research/persistent-ai-memory-lighthouse.html)
+- [Where Uniswap Fees Really Go](https://romo7.tech/en/uniswap-fees-research-2026.html)
+- [Research Sprint Sample — Persistent AI Memory](https://romo7.tech/en/work/research-sprint-sample.html)
+- [Research Notes](https://romo7.tech/en/notes.html)
+- [Projects](https://romo7.tech/en/projects.html)
+
+## Contact
+
+- [Work with Romo7](https://romo7.tech/en/collaborate.html)
+- X: https://x.com/Romo7X
+- Telegram: https://t.me/Romo7_base
+- GitHub: https://github.com/Romohub
