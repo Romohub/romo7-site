@@ -11,23 +11,23 @@
   <meta property="og:description" content="A real cross-process test of persistent AI agent memory using Lighthouse Memory." />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://romo7.tech/en/research/persistent-ai-memory-lighthouse.html" />
-  <link rel="stylesheet" href="../../styles.css" />
-  <style>
-    body{max-width:860px;margin:0 auto;padding:48px 24px;line-height:1.7}
-    article{max-width:760px;margin:auto}
-    h1{font-size:clamp(2rem,5vw,4rem);line-height:1.05;margin-bottom:1rem}
-    h2{margin-top:2.5rem}
-    .eyebrow,.meta{opacity:.65}
-    blockquote{margin:2rem 0;padding:1rem 1.25rem;border-left:3px solid currentColor}
-    code{overflow-wrap:anywhere}
-    .sources li{margin:.5rem 0}
-  </style>
+  <link rel="stylesheet" href="/home.css?v=20261127" />
 </head>
 <body>
-<article>
-  <p class="eyebrow">Romo7 Research · AI Infrastructure</p>
-  <h1>AI Agents Don’t Just Need Bigger Context Windows. They Need Memory That Survives the Session.</h1>
-  <p class="meta">Published 6 October 2026 · Hands-on research note</p>
+<a class="skip" href="#main-content">Skip to main content</a>
+
+<div class="wrap">
+<header class="topbar">
+<span><span class="mark">r7</span>&nbsp; romo7</span>
+<nav aria-label="Main navigation"><a href="../#services">Services</a><a href="../projects.html">Work</a><a href="../notes.html">Notes</a><a href="../#contact">Contact</a><a href="../../fa/" lang="fa">فا</a></nav>
+</header>
+
+<main id="main-content">
+<article class="article">
+<p><a href="../notes.html">← Romo7 Research Notes</a></p>
+<span class="kicker">Romo7 Research · AI Infrastructure</span>
+<h1>AI Agents Don’t Just Need Bigger Context Windows. They Need Memory That Survives the Session.</h1>
+<p class="meta">Published 6 October 2026 · Hands-on research note</p>
 
   <p>A lot of the current conversation about AI agents focuses on model quality: better reasoning, larger context windows, stronger tool use, cheaper inference. Those things matter. But while building workflows that are supposed to keep going across sessions, I kept running into a more basic problem: continuity.</p>
 
@@ -38,7 +38,7 @@
   <h2>The experiment</h2>
   <p>I wanted a test that reflected a real workflow rather than a toy preference like “the user likes dark mode.” My actual requirement is this:</p>
 
-  <blockquote>When the computer disconnects, continue cloud-safe research and resume device-dependent work after reconnection without asking the user to repeat the task.</blockquote>
+  <div class="callout"><p>When the computer disconnects, continue cloud-safe research and resume device-dependent work after reconnection without asking the user to repeat the task.</p></div>
 
   <p>I installed the official Lighthouse Memory SDK and used its batched engine with the local filesystem storage adapter. In one Node process, I called <code>remember()</code> with that workflow rule and forced immediate flushing. The SDK produced a content-addressed identifier (CID):</p>
 
@@ -79,12 +79,20 @@
   <p>That is the point where “AI memory” stops being a convenience feature and starts looking like infrastructure.</p>
 
   <h2>Sources</h2>
-  <ul class="sources">
+  <ul class="source-list">
     <li><a href="https://docs.lighthouse.storage/memory/intro">Lighthouse Memory introduction</a></li>
     <li><a href="https://docs.lighthouse.storage/memory/mcp/overview">Lighthouse MCP overview</a></li>
     <li><a href="https://docs.lighthouse.storage/memory/sdk/engine-batched">Lighthouse batched engine</a></li>
     <li><a href="https://www.lighthouse.storage/blogs/Composable%20Memory%20for%20AI%20Agents%20on%20S3%20R2%20and%20Open%20Source%20Models">Composable Memory for AI Agents</a></li>
   </ul>
 </article>
+</main>
+
+<footer>
+<span>Curious by nature. Useful on purpose. · Stay curious. Keep receipts.</span>
+<span class="footer-links"><a href="../projects.html">Projects</a><a href="../notes.html">Notes</a><a href="https://x.com/Romo7X" rel="me noopener">X ↗</a><a href="https://t.me/Romo7_base" rel="me noopener">Telegram ↗</a><a href="../../fa/" lang="fa">فارسی</a></span>
+<span>© 2026 Romo7</span>
+</footer>
+</div>
 </body>
 </html>
