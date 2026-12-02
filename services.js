@@ -14,9 +14,27 @@
   }
   document.querySelectorAll('.service-request-link').forEach(link => {
     link.addEventListener('click', () => {
-      if (allowedServices.has(link.dataset.service)) form.elements.service.value = link.dataset.service;
+      if (allowedServices.has(link.dataset.service)) {
+        form.elements.service.value = link.dataset.service;
+        updateContactButtons();
+      }
     });
   });
+  // D13: for clipping, video and ad briefs the first contact should be
+  // private (X), not the public GitHub form — so the X button becomes the
+  // primary action and the GitHub form link drops to outline. Other
+  // services keep the public GitHub form as primary.
+  const privateFirstServices = new Set(['clipping', 'video', 'ai_ads']);
+  const updateContactButtons = () => {
+    const githubLink = document.getElementById('githubRequestLink');
+    const xLink = document.getElementById('xContactLink');
+    if (!githubLink || !xLink) return;
+    const privateFirst = privateFirstServices.has(form.elements.service.value);
+    githubLink.className = 'btn ' + (privateFirst ? 'outline' : 'primary');
+    xLink.className = 'btn ' + (privateFirst ? 'primary' : 'outline');
+  };
+  form.elements.service.addEventListener('change', updateContactButtons);
+  updateContactButtons();
   form.addEventListener('submit', event => {
     event.preventDefault();
     const input = form.elements.input;
