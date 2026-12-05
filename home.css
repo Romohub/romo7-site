@@ -413,3 +413,37 @@ code.wallet{overflow-wrap:anywhere}
   .rate-group{margin-top:36px}
   .hero-actions{margin-top:28px}
 }
+
+/* ── Pixel set 2026-12-05 (assets/pixel/, spec: council/pixel/spec.md) ── */
+/* Hero art: text column + image column from 900px; RTL flips columns via grid, the art itself is not mirrored. */
+.hero-art{margin:32px 0 0}
+.hero--art h1{text-wrap:balance}
+.hero-art img{display:block;width:288px;max-width:100%;height:auto}
+@media (min-width: 900px){
+  .hero--art{display:grid;grid-template-columns:minmax(0,1fr) 288px;column-gap:48px;align-items:end}
+  .hero--art > *{grid-column:1}
+  .hero--art > .hero-art{grid-column:2;grid-row:1 / span 4;align-self:center;margin:0}
+  .hero--art h1{font-size:clamp(52px, 6.2vw, 76px);max-width:11ch}
+  html[dir="rtl"] .hero--art h1{font-size:clamp(44px, 5.4vw, 66px);max-width:none}
+  .hero--art p.lede{max-width:30em}
+}
+@media (min-width: 1100px){
+  .hero--art{grid-template-columns:minmax(0,1fr) 384px;column-gap:56px}
+  .hero-art img{width:384px}
+}
+/* Service / product icons: 64px on lead cards, 32px on rows (integer multiples of the 32-cell grid). */
+.rate-icon{display:block;margin-bottom:14px}
+.rate-body:has(> .rate-icon--32){display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:16px;align-content:start}
+.rate-body:has(> .rate-icon--32) > *{grid-column:1 / -1;justify-self:start}
+.rate-body:has(> .rate-icon--32) > h3{grid-column:2;grid-row:1;align-self:center}
+.rate-body > .rate-icon--32{grid-column:1;grid-row:1;align-self:center;margin:0}
+.sec-head--icon .sec-icon{display:block;margin-bottom:16px}
+/* Divider: replaces the hairline on the section that follows it. */
+.pixel-rule{display:block;width:240px;height:auto;margin:0 auto}
+.pixel-rule + section{border-top:0;padding-top:clamp(32px, 5vw, 56px)}
+/* 404 */
+.nf-art{display:block;width:192px;height:auto;margin-bottom:20px}
+@media (max-width: 720px){
+  .pixel-rule{width:180px}
+  .nf-art{width:128px}
+}

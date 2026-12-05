@@ -25,7 +25,7 @@ h1 mark{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yello
 .dot{width:14px;height:14px;background:var(--yellow);border-radius:50%}
 </style></head>
 <body><div class="card" id="card">
-  <div class="top"><div class="mark" id="mark">r7</div><div class="name">Romo7</div></div>
+  <div class="top"><div class="mark" id="mark">R7</div><div class="name">Romo7</div></div>
   <h1 id="h1"></h1>
   <div class="foot"><span class="small" id="small"></span><span class="dot"></span></div>
 </div>
@@ -37,5 +37,5 @@ document.getElementById('card').classList.add(lang==='fa'?'fa':'en');
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 document.getElementById('h1').innerHTML=esc(q.get('h1')||'').replace(/\[\[(.+?)\]\]/g,'<mark>$1</mark>');
 document.getElementById('small').textContent=q.get('small')||'romo7.tech';
-document.getElementById('mark').textContent=q.get('mark')||'r7';
+document.getElementById('mark').textContent=q.get('mark')||'R7';
 </script></body></html>
