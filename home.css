@@ -3,10 +3,10 @@
    single layer: 101 superseded declarations removed, computed styles
    verified identical before/after. Tokens: --paper #fafaf7, --ink #16191d,
    --muted #5b626b, --line #e2e4df, --yellow #ffd43b. */
-@font-face{font-family:'DM Sans';src:url('/assets/fonts/dmsans-var.woff') format('woff');font-weight:100 1000;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('/assets/fonts/dmsans-var.woff2') format('woff2'),url('/assets/fonts/dmsans-var.woff') format('woff');font-weight:100 1000;font-display:swap}
 /* W1 (2026-12-05): Persian faces restored — they were dropped in 110f505. ci/check_site.py now fails if a used family has no @font-face. */
-@font-face{font-family:'Vazirmatn';src:url('/assets/fonts/vazirmatn-var.woff') format('woff');font-weight:100 900;font-display:swap}
-@font-face{font-family:'Lalezar';src:url('/assets/fonts/lalezar.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'Vazirmatn';src:url('/assets/fonts/vazirmatn-var.woff2') format('woff2'),url('/assets/fonts/vazirmatn-var.woff') format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Lalezar';src:url('/assets/fonts/lalezar.woff2') format('woff2'),url('/assets/fonts/lalezar.woff') format('woff');font-weight:400;font-display:swap}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans', Arial, sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
