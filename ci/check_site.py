@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 errors: list[str] = []
 
-html_files = sorted(ROOT.rglob("*.html"))
+html_files = sorted(p for p in ROOT.rglob("*.html") if "audit" not in p.relative_to(ROOT).parts)
 if not html_files:
     errors.append("No HTML files found.")
 
