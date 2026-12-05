@@ -100,6 +100,41 @@ issue_form = ROOT / ".github" / "ISSUE_TEMPLATE" / "collaboration.yml"
 if not issue_form.exists():
     errors.append("Structured collaboration issue form is missing.")
 
+# Fonts: every web-font family a page asks for first must have an @font-face the page
+# actually loads (home.css or the page's own <style>). Commit 110f505 silently dropped
+# Vazirmatn/Lalezar while "computed styles" looked identical; this keeps that from recurring.
+SYSTEM_FAMILIES = {
+    "inherit", "initial", "unset", "serif", "sans-serif", "monospace", "system-ui", "ui-monospace",
+    "ui-sans-serif", "ui-serif", "-apple-system", "blinkmacsystemfont", "arial", "tahoma",
+    "segoe ui", "menlo", "consolas", "sf mono", "sfmono-regular", "courier new",
+}
+
+def _css_fonts(css: str) -> tuple[set[str], set[str]]:
+    faces = {m.strip().strip("'\"").lower()
+             for m in re.findall(r"@font-face\s*{[^}]*?font-family\s*:\s*([^;}]+)", css, flags=re.I)}
+    first = set()
+    for decl in re.findall(r"(?<![-\w])font-family\s*:\s*([^;}]+)", css, flags=re.I):
+        name = decl.split(",")[0].strip().strip("'\"").lower()
+        if name:
+            first.add(name)
+    return faces, first
+
+home_css_path = ROOT / "home.css"
+home_css = home_css_path.read_text(encoding="utf-8") if home_css_path.exists() else ""
+for path in html_files:
+    rel = path.relative_to(ROOT).as_posix()
+    if rel.startswith("assets/"):
+        continue  # standalone downloadable samples
+    text = path.read_text(encoding="utf-8")
+    css = "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", text, flags=re.S | re.I))
+    if "/home.css" in text:
+        css = home_css + "\n" + css
+    faces, used = _css_fonts(css)
+    for family in sorted(used - faces - SYSTEM_FAMILIES):
+        errors.append(f"{rel}: font-family '{family}' is used but no @font-face loads it")
+    if "/home.css" in text and 'lang="fa"' in text[:300] and "vazirmatn" not in faces:
+        errors.append(f"{rel}: Persian page without a Vazirmatn @font-face")
+
 analytics_config = ROOT / "analytics-config.json"
 try:
     analytics = json.loads(analytics_config.read_text(encoding="utf-8"))

@@ -4,6 +4,9 @@
    verified identical before/after. Tokens: --paper #fafaf7, --ink #16191d,
    --muted #5b626b, --line #e2e4df, --yellow #ffd43b. */
 @font-face{font-family:'DM Sans';src:url('/assets/fonts/dmsans-var.woff') format('woff');font-weight:100 1000;font-display:swap}
+/* W1 (2026-12-05): Persian faces restored — they were dropped in 110f505. ci/check_site.py now fails if a used family has no @font-face. */
+@font-face{font-family:'Vazirmatn';src:url('/assets/fonts/vazirmatn-var.woff') format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Lalezar';src:url('/assets/fonts/lalezar.woff') format('woff');font-weight:400;font-display:swap}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans', Arial, sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -143,7 +146,7 @@ html[dir="rtl"] .service-card h3{font-family:'Vazirmatn', sans-serif;font-weight
 .form-grid label > span{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
 .form-grid input, .form-grid select, .form-grid textarea{width:100%;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 12px}
 .form-grid textarea{resize:vertical}
-.form-grid input:focus, .form-grid select:focus, .form-grid textarea:focus{outline:2px solid var(--yellow);border-color:var(--ink)}
+.form-grid input:focus, .form-grid select:focus, .form-grid textarea:focus{outline:2px solid var(--ink);outline-offset:0;box-shadow:0 0 0 5px var(--yellow);border-color:var(--ink)}
 #briefResult{margin-top:24px}
 #briefResult label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
 #preparedBrief{width:100%;font:inherit;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px}
@@ -190,7 +193,7 @@ body{background:var(--paper);color:var(--ink)}
 .wrap{max-width:1040px;padding:0 28px}
 html[dir="rtl"] body{line-height:1.85}
 a:focus-visible, button:focus-visible, input:focus-visible,
-select:focus-visible, textarea:focus-visible, summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:4px}
+select:focus-visible, textarea:focus-visible, summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--yellow);border-radius:4px}
 .topbar{position:sticky;top:0;z-index:30;margin:0 -28px;padding:14px 28px;background:rgba(250, 250, 247, .94);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);font-size:15px;letter-spacing:0;text-transform:none;color:var(--ink)}
 .topbar > span{display:inline-flex;align-items:center;font-weight:800;letter-spacing:.02em;white-space:nowrap}
 .topbar > span a{display:inline-flex;align-items:center;gap:2px}
@@ -314,3 +317,72 @@ html[dir="rtl"] ol{list-style-type:persian}
 .gateway-hero h1{font-size:clamp(30px,4.8vw,48px);line-height:1.2;letter-spacing:-.02em;max-width:22em}
 /* Fix 1: film thumbnails in #work (16:9 stills, film accent on the tag). */
 #work .work-thumb{display:block;margin-top:14px;max-width:360px;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+
+/* ── Council fixes 2026-12-05 (W3–W10) ───────────────────────────── */
+/* W4: anchor targets clear the sticky header. */
+[id]{scroll-margin-top:88px}
+/* W3: brand link, nav groups, primary "start a project" link, current page. */
+.topbar .brand{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+.topbar nav{flex-wrap:nowrap}
+.topbar .nav-links{display:flex;align-items:center;gap:2px 22px}
+.topbar nav a{display:inline-flex;align-items:center;min-height:44px}
+.topbar nav a.nav-lang{min-width:44px;justify-content:center}
+.topbar nav a.nav-cta{min-height:40px;padding:0 16px;border:0;border-radius:var(--radius);background:var(--ink);color:var(--paper);font-weight:700;white-space:nowrap}
+.topbar nav a.nav-cta:hover{background:var(--yellow);color:var(--ink)}
+.topbar nav a[aria-current="page"]:not(.nav-cta){color:var(--ink);border-bottom-color:var(--ink)}
+/* W4: tap targets ≥44px without shifting the layout. */
+footer .footer-links a{display:inline-flex;align-items:center;min-height:44px}
+#services .row h3 a, #work .row h3 a{display:inline-block;padding-block:6px;margin-block:-6px}
+/* W6: service titles read as links (yellow highlighter underline). */
+#services .row h3 a{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:6px}
+/* W9: one shared film tag — dark tag with a small red dot. */
+#work .row .tag.tag--film{color:var(--ink);border-color:var(--ink)}
+.tag--film::before{content:'';display:inline-block;width:6px;height:6px;margin-inline-end:6px;border-radius:50%;background:#d62828;vertical-align:middle}
+/* W7: one loud button per block — card links become outline. */
+.service-card .service-request-link{background:var(--surface);color:var(--ink);border-color:var(--line-strong)}
+/* W5: inline form validation + quiet secondary actions. */
+.field-error{display:block;margin-top:6px;color:#b3261e;font-size:14px;font-weight:500}
+.form-grid [aria-invalid="true"]{border-color:#b3261e}
+.brief-hint{margin-top:10px;font-size:14px;color:var(--muted)}
+.brief-secondary{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin-top:8px;font-size:14px;color:var(--muted)}
+.brief-secondary a, .brief-secondary .linklike{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;font:inherit;font-weight:500;color:var(--ink);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.vh-heading{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* W10: gateway — bilingual h1, two equal language choices. */
+.gateway-hero .h1-fa{display:block;margin-top:14px;font-family:'Vazirmatn', sans-serif;font-weight:800;font-size:clamp(22px,3.2vw,32px);line-height:1.6;letter-spacing:0}
+.lang-choice{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px;max-width:760px}
+.lang-card{display:flex;flex-direction:column;gap:6px;min-height:120px;padding:22px 24px;border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
+.lang-card .lang-name{font-size:clamp(30px,4.6vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.lang-card[lang="fa"] .lang-name{font-family:'Lalezar', 'Vazirmatn', sans-serif;font-weight:400;letter-spacing:0;line-height:1.3}
+.lang-card small{font-size:15px;color:var(--muted)}
+.lang-card[lang="fa"] small{font-family:'Vazirmatn', sans-serif}
+.lang-card:hover{background:var(--yellow);border-color:var(--yellow)}
+.lang-card:hover small{color:var(--ink)}
+.gateway-also{margin-top:32px;max-width:640px;color:var(--muted)}
+.gateway-also[lang="fa"]{margin-top:10px;font-family:'Vazirmatn', sans-serif}
+.gateway-also a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:4px}
+/* W12: 404 page. */
+.nf-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media (max-width: 640px){
+  .case-cols{grid-template-columns:1fr !important;gap:18px}
+  .lang-choice{grid-template-columns:1fr}
+}
+/* W4: one-row header on phones; section links scroll sideways, CTA + language stay put. */
+@media (max-width: 720px){
+  .topbar{flex-direction:row;align-items:center;gap:10px;padding:6px 20px}
+  .topbar .brand-name{display:none}
+  .topbar nav{flex:1 1 auto;min-width:0;justify-content:flex-end;gap:6px 10px;font-size:14px}
+  .topbar .nav-links{flex:0 1 auto;min-width:0;gap:16px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to var(--fade-end,left),#000 80%,transparent);mask-image:linear-gradient(to var(--fade-end,left),#000 80%,transparent)}
+  html[dir="rtl"] .topbar .nav-links{--fade-end:left}
+  html[dir="ltr"] .topbar .nav-links{--fade-end:right}
+  .topbar .nav-links::-webkit-scrollbar{display:none}
+  .topbar nav a{padding:0;white-space:nowrap}
+  .topbar nav a.nav-cta{padding:0 12px}
+}
+.case-cols p a, .case-title h2 a{border-bottom:2px solid var(--yellow)}
+.case-title h2 a:hover, .case-cols p a:hover{background:var(--yellow)}
+.topbar .brand{min-width:44px}
+.topbar nav a.nav-cta{min-height:44px}
+#products .row h3 a{display:inline-block;padding-block:6px;margin-block:-6px}
+.service-card .service-proof-link{display:inline-flex;align-items:center;min-height:44px}
+/* English blocks inside RTL pages (gateway, 404) keep the Latin face. */
+html[dir="rtl"] [lang="en"][dir="ltr"], html[dir="rtl"] [lang="en"][dir="ltr"] .sec-head h2{font-family:'DM Sans', Arial, sans-serif;letter-spacing:-.01em}

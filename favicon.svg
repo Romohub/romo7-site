@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#ffdb00"/>
-<path d="M15 48V18h10v5c3-4 7-6 13-6v10c-8 0-13 4-13 12v9H15Z" fill="#171713"/>
-<path d="M40 18h10v30H40z" fill="#171713"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Romo7</title><rect width="64" height="64" rx="14" fill="#FFD43B"/><path fill="#16191d" d="M9 24h9v4.5c2.4-3.6 6.4-5.5 12-5.5v9c-7.6 0-12 3.4-12 9.5V50H9Z"/><path fill="#16191d" d="M33 14h23v8.5L45.2 50H34.4l10.2-27.5H33Z"/></svg>
