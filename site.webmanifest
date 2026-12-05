@@ -1,0 +1,14 @@
+{
+  "name": "Romo7",
+  "short_name": "Romo7",
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#fafaf7",
+  "background_color": "#fafaf7",
+  "icons": [
+    {"src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any"},
+    {"src": "/assets/icons/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any"},
+    {"src": "/assets/icons/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any"},
+    {"src": "/assets/icons/icon-maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable"}
+  ]
+}
