@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 T='file:///home/claude/council/og/template.html'
 JOBS=[
- ('fa','تبلیغ ویدیویی با هوش مصنوعی، [[تست چت‌بات فارسی]]','/home/claude/romo7-site/assets/og-fa.png'),
+ ('fa','ویدیوهایی که دیده می‌شوند، [[چت‌باتی که فارسی می‌فهمد.]]','/home/claude/romo7-site/assets/og-fa.png'),
  ('en','Short clips that get watched. [[Persian AI that works.]]','/home/claude/romo7-site/assets/og-en.png'),
 ]
 with sync_playwright() as p:
