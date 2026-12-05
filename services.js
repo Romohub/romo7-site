@@ -1,6 +1,21 @@
 /* Project briefs stay on the visitor's device. Nothing is sent from this site:
    the brief is prepared locally, then copied to the clipboard when the visitor
-   chooses to continue on X or Telegram (or copies it / opens GitHub manually). */
+   chooses to continue on X or Telegram (or copies it / opens GitHub manually).
+   Telegram also gets the brief as a prefilled draft (t.me/<user>?text=…); the
+   visitor still has to press send there. */
+
+/* Prompt Pack launch price: from 2026-12-16 00:00 Europe/Berlin (CET, UTC+1) the
+   launch-price elements ([data-price="launch"]) are hidden and the regular-price
+   elements ([data-price="regular"], hidden in the HTML) are shown. Without JS the
+   launch price stays visible; JSON-LD carries priceValidUntil/validFrom. */
+(() => {
+  'use strict';
+  const REGULAR_FROM = Date.parse('2026-12-16T00:00:00+01:00');
+  if (Date.now() < REGULAR_FROM) return;
+  document.querySelectorAll('[data-price="launch"]').forEach(el => { el.hidden = true; });
+  document.querySelectorAll('[data-price="regular"]').forEach(el => { el.hidden = false; });
+})();
+
 (() => {
   'use strict';
   const form = document.getElementById('serviceBriefForm');
@@ -65,6 +80,19 @@
     return new Intl.DateTimeFormat('en-GB', {dateStyle: 'long', timeZone: 'UTC'}).format(date);
   };
 
+  // Telegram prefilled draft: https://t.me/<username>?text=<url-encoded text> (core.telegram.org/api/links).
+  // Truncated by code points (never splits a surrogate pair) to keep the URL a sane length;
+  // the full brief is still copied to the clipboard on click as a fallback.
+  const TELEGRAM_BASE = 'https://t.me/Romo7_base';
+  const TELEGRAM_MAX = 3000;
+  const telegramLink = document.getElementById('telegramContactLink');
+  const setTelegramDraft = text => {
+    if (!telegramLink) return;
+    const chars = Array.from(text);
+    const draft = chars.length > TELEGRAM_MAX ? chars.slice(0, TELEGRAM_MAX - 1).join('') + '…' : text;
+    telegramLink.href = TELEGRAM_BASE + '?text=' + encodeURIComponent(draft);
+  };
+
   form.addEventListener('submit', event => {
     event.preventDefault();
     const field = name => form.elements[name].value.trim();
@@ -86,9 +114,10 @@
     if (field('deadline')) lines.push(say('Desired deadline: ', 'زمان تحویل دلخواه: ') + formatDate(field('deadline')));
     lines.push(say('Please confirm scope, availability and payment terms before starting.', 'لطفاً قبل از شروع، محدوده کار، امکان انجام و شرایط پرداخت را تأیید کنید.'));
     output.value = lines.join('\n\n');
+    setTelegramDraft(output.value);
     document.getElementById('briefResult').hidden = false;
-    status.textContent = say('Prepared locally; nothing sent. Choose X or Telegram — the brief is copied for you to paste. Do not include confidential details in the public GitHub form.',
-      'متن روی دستگاه شما آماده شد و چیزی ارسال نشده است. ایکس یا تلگرام را انتخاب کنید؛ متن برای چسباندن کپی می‌شود. در فرم عمومی GitHub اطلاعات محرمانه ننویسید.');
+    status.textContent = say('Prepared locally; nothing sent. Telegram opens with the brief filled in; for X it is copied for you to paste. Do not include confidential details in the public GitHub form.',
+      'متن روی دستگاه شما آماده شد و چیزی ارسال نشده است. در تلگرام متن آماده می‌شود؛ برای ایکس متن کپی می‌شود تا بچسبانید. در فرم عمومی GitHub اطلاعات محرمانه ننویسید.');
     output.focus();
   });
 
@@ -100,8 +129,11 @@
   const copyAndTell = channel => {
     if (!output.value) return;
     copyText().then(() => {
-      status.textContent = say(`Brief copied — paste it into the ${channelName[channel]} chat that just opened. Nothing was sent automatically.`,
-        `متن کپی شد؛ آن را در ${channelName[channel]} که باز شد بچسبانید. چیزی به‌طور خودکار ارسال نشده است.`);
+      status.textContent = channel === 'telegram'
+        ? say('Telegram opens with your brief filled in; if not, just paste — it is copied. Nothing was sent automatically.',
+          'متن در تلگرام آماده می‌شود؛ اگر نشد، فقط بچسبانید — کپی هم شده است. چیزی به‌طور خودکار ارسال نشده است.')
+        : say(`Brief copied — paste it into the ${channelName[channel]} chat that just opened. Nothing was sent automatically.`,
+          `متن کپی شد؛ آن را در ${channelName[channel]} که باز شد بچسبانید. چیزی به‌طور خودکار ارسال نشده است.`);
     }).catch(() => {
       output.focus(); output.select();
       status.textContent = say('Your browser blocked auto-copy: the brief is selected — copy it, then paste it in the chat.',
