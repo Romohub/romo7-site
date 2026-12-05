@@ -144,6 +144,15 @@ try:
         errors.append("analytics-config.json missing cloudflareWebAnalyticsToken.")
 except Exception as exc:
     errors.append(f"analytics-config.json invalid: {exc}")
+else:
+    # Owner decision Q1 (2026-12-05): when analytics is enabled, every page carries the
+    # cookieless Cloudflare Web Analytics beacon with the configured token.
+    if analytics.get("enabled") is True:
+        token = str(analytics.get("cloudflareWebAnalyticsToken", ""))
+        for path in html_files:
+            text = path.read_text(encoding="utf-8")
+            if "static.cloudflareinsights.com/beacon.min.js" not in text or token not in text:
+                errors.append(f"{path.relative_to(ROOT).as_posix()}: missing Cloudflare Web Analytics beacon")
 
 summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
 if summary_path:

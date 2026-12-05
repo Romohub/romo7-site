@@ -386,3 +386,10 @@ footer .footer-links a{display:inline-flex;align-items:center;min-height:44px}
 .service-card .service-proof-link{display:inline-flex;align-items:center;min-height:44px}
 /* English blocks inside RTL pages (gateway, 404) keep the Latin face. */
 html[dir="rtl"] [lang="en"][dir="ltr"], html[dir="rtl"] [lang="en"][dir="ltr"] .sec-head h2{font-family:'DM Sans', Arial, sans-serif;letter-spacing:-.01em}
+/* Owner decisions 2026-12-05: method line (old hero slogan), privacy note, reply promise. */
+#process .method-line{margin:-12px 0 32px;max-width:34em;font-size:clamp(18px,2.2vw,22px);line-height:1.6;font-weight:700;color:var(--ink)}
+.privacy-note{margin-top:8px;max-width:640px;font-size:14px;color:var(--muted)}
+.reply-promise{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;color:var(--ink)}
+.nowrap{white-space:nowrap}
+footer .footer-links{display:flex;flex-wrap:wrap;column-gap:18px}
+footer .footer-links a{margin-inline-start:0}

@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- Romo7 OG card template. Params via query string: ?lang=fa|en&h1=...&mark=...&small=...
+     Highlight a phrase in h1 by wrapping it in [[ ]]. Rendered at 1200x630 by render.py. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'DM Sans';src:url('file:///home/claude/romo7-site/assets/fonts/dmsans-var.woff') format('woff');font-weight:100 1000}
+@font-face{font-family:'Vazirmatn';src:url('file:///home/claude/romo7-site/assets/fonts/vazirmatn-var.woff') format('woff');font-weight:100 900}
+@font-face{font-family:'Lalezar';src:url('file:///home/claude/romo7-site/assets/fonts/lalezar.woff') format('woff');font-weight:400}
+:root{--paper:#fafaf7;--ink:#16191d;--muted:#5b626b;--line:#e2e4df;--yellow:#ffd43b}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1200px;height:630px;background:var(--paper);color:var(--ink);overflow:hidden}
+.card{position:relative;width:1200px;height:630px;padding:72px 88px;display:flex;flex-direction:column;justify-content:space-between}
+.top{display:flex;align-items:center;gap:20px}
+.mark{direction:ltr;font-family:'DM Sans',sans-serif;font-weight:800;font-size:44px;letter-spacing:-.02em;line-height:1;
+  background:var(--yellow);color:var(--ink);width:96px;height:96px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.name{direction:ltr;font-family:'DM Sans',sans-serif;font-weight:700;font-size:28px}
+h1{font-weight:400;color:var(--ink)}
+h1 mark{background:linear-gradient(transparent 58%,var(--yellow) 58%,var(--yellow) 92%,transparent 92%);color:inherit;padding:0 .06em}
+.fa{direction:rtl;font-family:'Vazirmatn',sans-serif}
+.fa h1{font-family:'Lalezar',sans-serif;font-size:80px;line-height:1.35;max-width:1000px}
+.en{direction:ltr;font-family:'DM Sans',sans-serif}
+.en h1{font-weight:700;font-size:76px;line-height:1.08;letter-spacing:-.025em;max-width:1000px}
+.foot{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;align-items:center}
+.small{direction:ltr;font-family:'DM Sans',sans-serif;font-size:28px;font-weight:600;color:var(--muted)}
+.dot{width:14px;height:14px;background:var(--yellow);border-radius:50%}
+</style></head>
+<body><div class="card" id="card">
+  <div class="top"><div class="mark" id="mark">r7</div><div class="name">Romo7</div></div>
+  <h1 id="h1"></h1>
+  <div class="foot"><span class="small" id="small"></span><span class="dot"></span></div>
+</div>
+<script>
+const q=new URLSearchParams(location.search);
+const lang=q.get('lang')||'en';
+document.documentElement.lang=lang;
+document.getElementById('card').classList.add(lang==='fa'?'fa':'en');
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+document.getElementById('h1').innerHTML=esc(q.get('h1')||'').replace(/\[\[(.+?)\]\]/g,'<mark>$1</mark>');
+document.getElementById('small').textContent=q.get('small')||'romo7.tech';
+document.getElementById('mark').textContent=q.get('mark')||'r7';
+</script></body></html>
