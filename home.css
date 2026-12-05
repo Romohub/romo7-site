@@ -52,7 +52,7 @@ footer .footer-links a:hover{background:var(--yellow)}
   .row .tag{grid-column:2;text-align:start}
   .steps{grid-template-columns:1fr}
   .topbar nav a{margin-inline-start:14px}
-  .sales-top, .case-grid, .service-grid, .article-row, .facts{grid-template-columns:1fr !important}
+  .sales-top, .case-grid, .article-row, .facts{grid-template-columns:1fr !important}
   .cards, .link-list, .form-grid, .process-list{grid-template-columns:1fr !important}
 }
 html[dir="rtl"] .kicker{letter-spacing:0}
@@ -125,15 +125,6 @@ html[dir="rtl"] .sales-section h3{font-family:'Vazirmatn', sans-serif;font-weigh
 .contact-area .btn.primary{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
 .contact-area .btn.outline:hover{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
 .contact-area .disclaimer{font-size:14px;margin-top:24px;max-width:880px}
-.service-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
-.service-card{background:#fff;border:1px solid var(--line);border-radius:8px}
-.service-card .service-kicker{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.08em}
-.service-card h3{font-size:21px;margin:10px 0 6px}
-html[dir="rtl"] .service-card h3{font-family:'Vazirmatn', sans-serif;font-weight:800}
-.service-card p{color:var(--muted);font-size:15px;margin-top:8px}
-.service-card .service-request-link{border-bottom:2px solid var(--ink);padding-bottom:2px}
-.service-card .service-request-link:hover{border-bottom-color:var(--yellow)}
-.service-card .service-proof-link{display:inline-block;margin-top:12px;margin-inline-start:16px;font-weight:700;color:var(--muted)}
 .econ-note{color:var(--muted);font-size:14px;margin-top:20px;max-width:720px}
 .econ-table{margin-top:20px;max-width:560px}
 .econ-table > div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
@@ -217,16 +208,6 @@ section{padding:clamp(48px, 7vw, 80px) 0;border-top:1px solid var(--line)}
 .sec-head{display:block;margin-bottom:32px}
 .sec-num{display:none}
 .sec-head h2, html[dir="rtl"] .sec-head h2{font-size:clamp(26px, 3.6vw, 34px)}
-#services .row{display:grid;grid-template-columns:minmax(0, 1fr) auto;column-gap:0;align-items:baseline;padding:22px 0;margin:0;background:none;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;transform:none;transition:none}
-#services .row:last-of-type{border-bottom:0}
-#services .row .n{display:none}
-#services .row > div{display:contents}
-#services .row h3{grid-column:1;grid-row:1;display:flex;align-items:baseline;font-size:20px}
-#services .row h3::after{content:'';flex:1;min-width:24px;margin:0 14px;border-bottom:2px dotted var(--line-strong);transform:translateY(-4px)}
-#services .row h3 a:hover{background:none;box-shadow:inset 0 -.38em 0 var(--yellow)}
-#services .row .tag{grid-column:2;grid-row:1 / span 2;align-self:start;padding:0;border:0;background:none;border-radius:0;font-size:18px;font-weight:800;text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
-#services .row .tag small{display:block;margin-top:2px;font-size:13px;font-weight:400;color:var(--muted)}
-#services .row p{grid-column:1;grid-row:2;margin-top:6px;max-width:36em;padding-inline-end:24px;color:var(--muted);font-size:16px}
 #work .row{display:grid;grid-template-columns:72px minmax(0, 1fr) auto;gap:20px;align-items:baseline;padding:24px 0;margin:0;background:none;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;transform:none;transition:none}
 #work .row:last-of-type{border-bottom:0}
 #work .row .n{width:auto;height:auto;background:none;border-radius:0;color:var(--muted);font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
@@ -266,13 +247,8 @@ html[dir="rtl"] .page-hero h1, html[dir="rtl"] .sales-top h1{line-height:1.45}
 .case-state{border-radius:999px;padding:3px 11px;background:var(--yellow);font-weight:700}
 .case-state.muted{background:var(--surface)}
 .themes b{border-radius:999px;background:var(--surface);border-color:var(--line);font-weight:500}
-.offer-panel, .tile, .paper, .service-card, .link-list a{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:none}
+.offer-panel, .tile, .paper, .link-list a{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:none}
 .offer-panel{border-top:4px solid var(--ink);border-radius:0 0 var(--radius) var(--radius)}
-.service-card{padding:26px;transition:border-color .15s ease}
-.service-card:hover{transform:none;box-shadow:none;border-color:var(--line-strong)}
-.service-price{display:block;margin-top:4px;padding:0;border:0;background:none;border-radius:0;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
-.service-card .service-request-link{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;padding:0 16px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--ink);color:var(--paper);font-weight:700}
-.service-card .service-request-link:hover{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
 .link-list a:hover{background:var(--yellow);border-color:var(--yellow)}
 .contact-area, .cta-band{background:var(--surface) !important;color:var(--ink) !important;border:1px solid var(--line) !important;border-top:4px solid var(--ink) !important;border-radius:0 0 var(--radius) var(--radius) !important}
 .contact-area h2, .cta-band h2{color:var(--ink)}
@@ -290,10 +266,6 @@ html[dir="rtl"] .page-hero h1, html[dir="rtl"] .sales-top h1{line-height:1.45}
   .topbar{margin:0 -20px;padding:12px 20px;flex-direction:column;align-items:flex-start;gap:8px}
   .topbar nav{gap:2px 16px;font-size:14px}
   .topbar nav a{padding:8px 0}
-  #services .row{grid-template-columns:1fr}
-  #services .row h3::after{display:none}
-  #services .row .tag{grid-column:1;grid-row:2;text-align:start;margin-top:4px;font-size:16px}
-  #services .row p{grid-row:3;padding:0}
   #work .row{grid-template-columns:1fr;gap:6px}
   #work .row > *{grid-column:1}
   #work .row .tag{justify-self:start;margin-top:6px}
@@ -306,10 +278,9 @@ html[dir="rtl"] .page-hero h1, html[dir="rtl"] .sales-top h1{line-height:1.45}
   *{transition:none !important;animation:none !important}
 }
 .vh{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.service-price small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:2px}
-.service-card .service-kicker, .tile .digit, .process-list > div > span{display:none}
 html[dir="rtl"] ol{list-style-type:persian}
-.hero > .avatar{margin-bottom:24px}
+.hero > .avatar, .hero > picture .avatar{margin-bottom:24px}
+.hero-id picture{flex:none}
 
 /* ── Design fixes 2026-12-02 ─────────────────────────────────────── */
 /* D7: the language gateway leads with the value statement, so its h1 is
@@ -332,14 +303,9 @@ html[dir="rtl"] ol{list-style-type:persian}
 .topbar nav a[aria-current="page"]:not(.nav-cta){color:var(--ink);border-bottom-color:var(--ink)}
 /* W4: tap targets ≥44px without shifting the layout. */
 footer .footer-links a{display:inline-flex;align-items:center;min-height:44px}
-#services .row h3 a, #work .row h3 a{display:inline-block;padding-block:6px;margin-block:-6px}
-/* W6: service titles read as links (yellow highlighter underline). */
-#services .row h3 a{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:6px}
 /* W9: one shared film tag — dark tag with a small red dot. */
 #work .row .tag.tag--film{color:var(--ink);border-color:var(--ink)}
 .tag--film::before{content:'';display:inline-block;width:6px;height:6px;margin-inline-end:6px;border-radius:50%;background:#d62828;vertical-align:middle}
-/* W7: one loud button per block — card links become outline. */
-.service-card .service-request-link{background:var(--surface);color:var(--ink);border-color:var(--line-strong)}
 /* W5: inline form validation + quiet secondary actions. */
 .field-error{display:block;margin-top:6px;color:#b3261e;font-size:14px;font-weight:500}
 .form-grid [aria-invalid="true"]{border-color:#b3261e}
@@ -382,8 +348,6 @@ footer .footer-links a{display:inline-flex;align-items:center;min-height:44px}
 .case-title h2 a:hover, .case-cols p a:hover{background:var(--yellow)}
 .topbar .brand{min-width:44px}
 .topbar nav a.nav-cta{min-height:44px}
-#products .row h3 a{display:inline-block;padding-block:6px;margin-block:-6px}
-.service-card .service-proof-link{display:inline-flex;align-items:center;min-height:44px}
 /* English blocks inside RTL pages (gateway, 404) keep the Latin face. */
 html[dir="rtl"] [lang="en"][dir="ltr"], html[dir="rtl"] [lang="en"][dir="ltr"] .sec-head h2{font-family:'DM Sans', Arial, sans-serif;letter-spacing:-.01em}
 /* Owner decisions 2026-12-05: method line (old hero slogan), privacy note, reply promise. */
@@ -393,3 +357,59 @@ html[dir="rtl"] [lang="en"][dir="ltr"], html[dir="rtl"] [lang="en"][dir="ltr"] .
 .nowrap{white-space:nowrap}
 footer .footer-links{display:flex;flex-wrap:wrap;column-gap:18px}
 footer .footer-links a{margin-inline-start:0}
+.tile .digit, .process-list > div > span{display:none}
+#work .row h3 a{display:inline-block;padding-block:6px;margin-block:-6px}
+
+/* ── Polish 2026-12-05: rate cards + page rhythm ─────────────────── */
+/* Rate card: one component for home #services and collaborate #paid-services.
+   Two lead offers per language sit side by side under a 4px ink rule; the rest
+   are ruled rows (name, outcome, what you get | price, one outline action). */
+.rate-lead{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:0 40px}
+.rate-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.rate-list .rate-card:last-child{border-bottom:1px solid var(--line)}
+.rate-card h3{font-size:21px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+html[dir="rtl"] .rate-card h3{font-family:'Vazirmatn', sans-serif;font-weight:800;letter-spacing:0;line-height:1.5}
+.rate-outcome{margin-top:6px;max-width:34em;color:var(--ink)}
+.rate-includes{list-style:none;display:grid;gap:4px;margin-top:12px;font-size:15px;line-height:1.55;color:var(--muted)}
+html[dir="rtl"] .rate-includes{line-height:1.75}
+.rate-includes li{position:relative;padding-inline-start:18px}
+.rate-includes li::before{content:'';position:absolute;inset-inline-start:2px;top:.62em;width:6px;height:6px;border-radius:1px;background:var(--ink)}
+html[dir="rtl"] .rate-includes li::before{top:.72em}
+.rate-meta{display:inline-flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding:3px 10px;border:1px solid var(--line-strong);border-radius:999px;font-size:13px;color:var(--ink)}
+.rate-meta span{font-weight:700}
+.rate-side{display:flex;flex-direction:column;align-items:flex-end;gap:14px;text-align:end}
+.rate-price{font-size:19px;font-weight:800;line-height:1.35;font-variant-numeric:tabular-nums}
+.rate-price small{display:block;margin-top:4px;font-size:13px;font-weight:400;color:var(--muted)}
+.rate-actions{display:flex;flex-direction:column;align-items:flex-end}
+.rate-card .btn{min-height:44px;padding:9px 16px;font-size:15px;white-space:nowrap}
+.rate-proof{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:5px}
+.rate-proof:hover{background:var(--yellow)}
+.rate-card--lead{grid-row:span 2;grid-template-columns:1fr;grid-template-rows:subgrid;gap:0;padding:24px 0 28px;border-top:4px solid var(--ink)}
+.rate-card--lead h3{font-size:clamp(22px,2.6vw,26px)}
+.rate-card--lead .rate-side{align-items:flex-start;justify-content:flex-start;gap:14px;padding-top:22px;text-align:start}
+.rate-card--lead .rate-body{padding-bottom:22px;border-bottom:1px dashed var(--line-strong)}
+.rate-card--lead .rate-price{font-size:22px}
+.rate-card--lead .rate-actions{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 20px}
+.rate-group{margin:48px 0 0;padding-bottom:12px;font-size:15px;font-weight:700;color:var(--muted)}
+/* Section rhythm: one heading pattern (optional small label + h2), quiet notes. */
+.sec-head .kicker{display:block;margin-bottom:8px}
+.section-note{max-width:640px;margin-top:20px;font-size:15px;color:var(--muted)}
+.sec-head + .section-note{margin-top:0}
+.contact-lede{margin-top:16px;max-width:34em}
+.actions--flush{margin-top:0}
+.steps--spaced{margin-top:28px}
+code.wallet{overflow-wrap:anywhere}
+.notes-more{margin-top:32px}
+.econ-table b small{margin-inline-start:6px;font-size:13px;font-weight:400;color:var(--muted)}
+.hero-actions{margin-top:36px}
+@media (max-width: 720px){
+  .rate-lead{grid-template-columns:1fr;grid-template-rows:none}
+  .rate-card--lead{grid-row:auto;grid-template-rows:auto auto}
+  .rate-card .btn{white-space:normal}
+  .rate-card{grid-template-columns:1fr;gap:16px;padding:24px 0}
+  .rate-side, .rate-card--lead .rate-side{align-items:flex-start;gap:12px;text-align:start}
+  .rate-actions, .rate-card--lead .rate-actions{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 20px}
+  .rate-lead .rate-card--lead + .rate-card--lead{margin-top:20px}
+  .rate-group{margin-top:36px}
+  .hero-actions{margin-top:28px}
+}
