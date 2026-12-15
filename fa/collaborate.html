@@ -138,7 +138,7 @@
 
 <section id="checkout">
 <div class="sec-head"><span class="sec-num">۰۳</span><h2>تسویه — سفارش در یک دقیقه</h2></div>
-<p style="color: var(--muted); max-width: 640px;">پکیج را انتخاب کنید، با USDT/USDC پرداخت کنید و سفارش را ثبت کنید. کد سفارش، مبلغ و متن پیام خودکار ساخته می‌شود. تأیید پرداخت و تحویل فعلاً دستی است.</p>
+<p style="color: var(--muted); max-width: 640px;">پکیج را انتخاب کنید، با USDT/USDC پرداخت کنید و سفارش را ثبت کنید. کد سفارش، مبلغ و متن پیام خودکار ساخته می‌شود. هش تراکنش را وارد کنید تا پرداخت همان لحظه روی زنجیره بررسی شود (Base، Polygon، Solana). تحویل دستی است.</p>
 <form id="checkoutForm">
 <div class="form-grid">
 <label><span>پکیج</span><select name="package" required>
@@ -151,6 +151,7 @@
 <label><span>نام / هندل</span><input name="name" required maxlength="100"></label>
 <label><span>تماس (ایمیل / ایکس / تلگرام)</span><input name="contact" required maxlength="150"></label>
 <label><span>هش تراکنش (بعد از پرداخت)</span><input name="tx" maxlength="200" dir="ltr"></label>
+<div><button type="button" class="btn outline" id="verifyTx">بررسی پرداخت روی زنجیره</button><p id="verifyStatus" class="econ-note" hidden role="status"></p></div>
 </div>
 <div class="steps" style="margin-top:24px;">
 <div class="step"><span class="n">۰۱</span><h3>پرداخت EVM (Base/Polygon)</h3><img src="/assets/samples/pay-evm-qr.svg" alt="QR آدرس پرداخت EVM" width="160" height="160" loading="lazy"><p dir="ltr"><code style="overflow-wrap:anywhere;">0x31297b9a25e93C9C885c7Eb4d6dfd8Ae8EBa155f</code></p><button type="button" class="btn outline" data-copy="0x31297b9a25e93C9C885c7Eb4d6dfd8Ae8EBa155f">کپی آدرس</button></div>
@@ -162,7 +163,7 @@
 <p><strong>کد سفارش:</strong> <code id="orderRef"></code> · <strong>مبلغ:</strong> <span id="orderAmount"></span></p>
 <div class="actions"><a id="orderMail" class="btn primary" href="#">ارسال سفارش با ایمیل</a>
 <a id="orderIssue" class="btn outline" href="#" target="_blank" rel="noopener noreferrer">ارسال سفارش با گیت‌هاب</a></div>
-<p class="econ-note">خودکار: کد سفارش، مبلغ، QR و متن آماده. دستی: تأیید پرداخت و تحویل.</p>
+<p class="econ-note">خودکار: کد سفارش، مبلغ، QR، بررسی پرداخت روی زنجیره و متن آماده. دستی: تحویل.</p>
 </div>
 </section>
 

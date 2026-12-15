@@ -127,7 +127,7 @@
 
 <section id="checkout">
 <div class="sec-head"><span class="sec-num">03</span><h2>Checkout — order in one minute</h2></div>
-<p style="color: var(--muted); max-width: 640px;">Pick a package, pay in USDT/USDC, submit the order. The order reference, amount and message are generated automatically. Payment confirmation and delivery are manual for now — you get a reply after the tx is checked.</p>
+<p style="color: var(--muted); max-width: 640px;">Pick a package, pay in USDT/USDC, submit the order. The order reference, amount and message are generated automatically. Paste your tx hash and the payment is verified on-chain instantly (Base, Polygon, Solana). Delivery is manual — you get a reply after ordering.</p>
 <form id="checkoutForm">
 <div class="form-grid">
 <label><span>Package</span><select name="package" required>
@@ -139,7 +139,8 @@
 <label><span>Amount (USD)</span><input name="amount" type="number" min="1" step="0.01" value="100" required></label>
 <label><span>Your name / handle</span><input name="name" required maxlength="100"></label>
 <label><span>Contact (email / X / Telegram)</span><input name="contact" required maxlength="150"></label>
-<label><span>Tx hash (after paying, optional now)</span><input name="tx" maxlength="200" dir="ltr"></label>
+<label><span>Tx hash (after paying)</span><input name="tx" maxlength="200" dir="ltr"></label>
+<div><button type="button" class="btn outline" id="verifyTx">Verify payment on-chain</button><p id="verifyStatus" class="econ-note" hidden role="status"></p></div>
 </div>
 <div class="steps" style="margin-top:24px;">
 <div class="step"><span class="n">01</span><h3>Pay — EVM (Base/Polygon)</h3><img src="/assets/samples/pay-evm-qr.svg" alt="QR code for EVM payment address" width="160" height="160" loading="lazy"><p dir="ltr"><code style="overflow-wrap:anywhere;">0x31297b9a25e93C9C885c7Eb4d6dfd8Ae8EBa155f</code></p><button type="button" class="btn outline" data-copy="0x31297b9a25e93C9C885c7Eb4d6dfd8Ae8EBa155f">Copy address</button></div>
@@ -151,7 +152,7 @@
 <p><strong>Order reference:</strong> <code id="orderRef"></code> · <strong>Amount:</strong> <span id="orderAmount"></span></p>
 <div class="actions"><a id="orderMail" class="btn primary" href="#">Send order by email</a>
 <a id="orderIssue" class="btn outline" href="#" target="_blank" rel="noopener noreferrer">Send order via GitHub</a></div>
-<p class="econ-note">Automatic: order reference, amount, QR, prefilled message. Manual: payment confirmation and delivery. No escrow.</p>
+<p class="econ-note">Automatic: order reference, amount, QR, on-chain payment check, prefilled message. Manual: delivery. No escrow.</p>
 </div>
 </section>
 
