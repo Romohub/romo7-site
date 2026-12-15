@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'self'">
 <meta name="theme-color" content="#fafaf7">
 <title>Romo7 — AI clipping and Persian AI QA</title>
 <meta name="description" content="Romo7 cuts long streams and podcasts into short clips people watch, and tests Persian chatbots and RAG with real cases. Clear starting prices, reply within 48 hours.">
@@ -41,20 +43,19 @@
       "url": "https://romo7.tech/en/collaborate.html#products",
       "brand": {"@type": "Brand", "name": "Romo7"},
       "offers": [
-        {"@type": "Offer", "name": "Launch price", "price": "12", "priceCurrency": "USD", "priceValidUntil": "2026-12-15", "availability": "https://schema.org/InStock", "url": "https://romo7.tech/en/collaborate.html#products"},
-        {"@type": "Offer", "name": "Regular price", "price": "19", "priceCurrency": "USD", "validFrom": "2026-12-16", "availability": "https://schema.org/InStock", "url": "https://romo7.tech/en/collaborate.html#products"}
+        {"@type": "Offer", "name": "Price", "price": "12", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://romo7.tech/en/collaborate.html#products"}
       ]
     },
     {
       "@type": "Service",
       "name": "AI Clipping for Web3 Creators",
-      "description": "Your long-form video, cut into short clips people actually watch. Hook in the first two seconds, burned-in captions, zoom on the payoff — from trading lives, crypto podcasts and Spaces.",
+      "description": "Your long-form video, cut into short clips people actually watch. Hook in the first two seconds, burned-in captions, clean single-take edit, zero zooms — from trading lives, crypto podcasts and Spaces.",
       "provider": {"@type": "ProfessionalService", "name": "Romo7", "url": "https://romo7.tech/en/"},
       "areaServed": "Worldwide",
       "offers": [
         {"@type": "Offer", "name": "Pilot", "description": "4 clips in 48 hours", "price": "100", "priceCurrency": "USD", "url": "https://romo7.tech/en/collaborate.html"},
         {"@type": "Offer", "name": "Pack", "description": "12 clips", "price": "300", "priceCurrency": "USD", "url": "https://romo7.tech/en/collaborate.html"},
-        {"@type": "Offer", "name": "Monthly retainer", "description": "12 clips a month, priority queue", "price": "600", "priceCurrency": "USD", "url": "https://romo7.tech/en/collaborate.html"}
+        {"@type": "Offer", "name": "Monthly retainer", "description": "30 clips a month, priority queue", "price": "600", "priceCurrency": "USD", "url": "https://romo7.tech/en/collaborate.html"}
       ]
     }
   ]
@@ -68,7 +69,7 @@
 <div class="wrap">
 <header class="topbar">
 <a class="brand" href="./" aria-label="Romo7, home"><span class="mark">R7</span><span class="brand-name">romo7</span></a>
-<nav aria-label="Main navigation"><div class="nav-links"><a href="#services">Services</a><a href="#work">Work</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a></div><a class="nav-cta" href="collaborate.html#service-request">Start a project</a><a class="nav-lang" href="/fa/" lang="fa">فا</a></nav>
+<nav aria-label="Main navigation"><div class="nav-links"><a href="#services">Services</a><a href="#work">Work</a><a href="projects.html">Projects</a><a href="notes.html">Notes</a></div><a class="nav-cta" data-track="start_project" href="collaborate.html#service-request">Start a project</a><a class="nav-lang" href="/fa/" lang="fa">فا</a></nav>
 </header>
 
 <main id="main-content">
@@ -76,7 +77,7 @@
 <div class="hero-id"><picture><source type="image/webp" srcset="/assets/romo-avatar.webp"><img class="avatar" src="/assets/romo-avatar.png" alt="Romo7 pixel avatar" width="52" height="52"></picture><span><strong>Romo7</strong><br>Independent studio for research and AI</span></div>
 <h1>Short clips that get watched. Persian AI that works.</h1>
 <p class="lede">AI clipping from $100 for a 4-clip pilot delivered in 48 hours, and Persian chatbot QA from $79 with ten agreed test cases and a written retest.</p>
-<p class="actions hero-actions"><a class="btn primary" href="collaborate.html#service-request">Start a project</a><a class="btn outline" href="#work">See the work</a></p>
+<p class="actions hero-actions"><a class="btn primary" data-track="start_project" href="collaborate.html#service-request">Start a project</a><a class="btn outline" href="#work">See the work</a></p>
 <figure class="hero-art"><img src="/assets/pixel/hero.svg" alt="Romo7's pixel mascot at a desk; the monitor shows a vertical video and a chat reply with a check mark" width="384" height="256" fetchpriority="high" decoding="async"></figure>
 </section>
 
@@ -97,7 +98,7 @@
 <img class="rate-icon rate-icon--64" src="/assets/pixel/clip.svg" alt="" width="64" height="64" loading="lazy" aria-hidden="true">
 <h3>AI Clipping for Web3 Creators</h3>
 <p class="rate-outcome">Your long-form video, cut into short clips people actually watch.</p>
-<ul class="rate-includes"><li>Hook in the first two seconds, burned-in captions, zoom on the payoff</li><li>Every clip credits its source; nothing goes out without your approval</li><li>Pack: 12 clips · Monthly: 12 clips a month, priority queue</li></ul>
+<ul class="rate-includes"><li>Hook in the first two seconds, burned-in captions, clean single-take edit, zero zooms</li><li>Every clip credits its source; nothing goes out without your approval</li><li>Pack: 12 clips · Monthly: 30 clips a month, priority queue</li></ul>
 <p class="rate-meta"><span>Delivery</span> Pilot: 4 clips in 48 hours</p>
 <!-- SAMPLE SLOT (clipping): a sample clip thumbnail/video goes here later, e.g. <a><picture class="rate-sample"> with width/height + loading="lazy"; no visible placeholder until then. -->
 </div>
@@ -217,8 +218,8 @@
 <ul class="rate-includes"><li>60 ready-to-use prompts, as a PDF and a plain text file</li><li>Organized by task: video, image, writing, music, presentation, coding and automation</li><li>Built from my own tested AI-tool picks (CapCut AI, Canva AI, ChatGPT, Suno AI, Gamma AI and more)</li></ul>
 </div>
 <div class="rate-side">
-<p class="rate-price" data-price="launch">$12 launch<small><span class="vh"> · </span>Until 15 Dec 2026 · Regular $19</small></p>
-<p class="rate-price" data-price="regular" hidden>$19</p>
+<p class="rate-price">$12</p>
+
 <div class="rate-actions"><a class="btn outline" href="collaborate.html#products">How to buy</a></div>
 </div>
 </article>
@@ -257,6 +258,8 @@
 <span class="footer-links"><a href="projects.html">Projects</a><a href="notes.html">Notes</a><a href="https://x.com/Romo7X" rel="me noopener">X ↗</a><a href="https://t.me/Romo7_base" rel="me noopener">Telegram ↗</a><a href="https://www.youtube.com/@Romo7AI" rel="me noopener">YouTube ↗</a><a href="https://www.instagram.com/romo7ai/" rel="me noopener">Instagram ↗</a><a href="https://www.tiktok.com/@romo7ai" rel="me noopener">TikTok ↗</a><a href="/fa/">فارسی</a></span>
 <span>© 2026 Romo7</span>
 </footer>
+<a class="sticky-cta" href="collaborate.html?service=clipping#service-request" data-track="start_project_sticky">Start a project — Pilot $100</a>
 </div>
 <script src="../services.js" defer></script>
+<script defer src="/track.js"></script>
 </body></html>
