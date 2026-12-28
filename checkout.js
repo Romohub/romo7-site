@@ -111,14 +111,14 @@ var vbtn=document.getElementById('verifyTx');
 if(vbtn)vbtn.addEventListener('click',runVerify);
 form.addEventListener('submit',function(e){e.preventDefault();
 var fd=new FormData(form);var pkg=fd.get('package');var amount=fd.get('amount');
-var name=fd.get('name')||'';var contact=fd.get('contact')||'';var tx=(fd.get('tx')||'').trim();
+var name=fd.get('name')||'';var brief=fd.get('brief')||'';var contact=fd.get('contact')||'';var tx=(fd.get('tx')||'').trim();
 var finish=function(){
 var r=ref();
-var lines=['Order reference: '+r,'Package: '+pkg,'Amount (USD/USDT/USDC): '+amount,'Name: '+name,'Contact: '+contact,'Tx hash / receipt: '+tx,'On-chain check: '+(lastVerify||'not checked')];
+var lines=['Order reference: '+r,'Package: '+pkg,'Amount (USD/USDT/USDC): '+amount,'Name: '+name,'Contact: '+contact,'Brief / source: '+brief,'Tx hash / receipt: '+tx,'On-chain check: '+(lastVerify||'not checked')];
 var body=encodeURIComponent(lines.join('\n'));
 document.getElementById('orderRef').textContent=r;
 document.getElementById('orderAmount').textContent='$'+amount;
-document.getElementById('orderMail').href='mailto:mr.rojin7@gmail.com?subject='+encodeURIComponent('Romo7 order '+r)+'&body='+body;
+document.getElementById('orderMail').href='mailto:hello@romo7.tech?subject='+encodeURIComponent('Romo7 order '+r)+'&body='+body;
 document.getElementById('orderIssue').href='https://github.com/Romohub/romo7-site/issues/new?title='+encodeURIComponent('Order '+r+' — '+pkg)+'&body='+body;
 out.hidden=false;out.scrollIntoView({behavior:'smooth'});
 if(window.__r7track)window.__r7track('checkout_order_created');
@@ -126,6 +126,7 @@ if(window.__r7track)window.__r7track('checkout_order_created');
 if(tx)runVerify().then(finish);else finish();
 });
 var sel=form.querySelector('[name=package]'),amt=form.querySelector('[name=amount]');
+if(new URLSearchParams(location.search).get('service')==='clipping'&&sel){sel.selectedIndex=0;if(amt)amt.value='100';}
 if(sel&&amt){sel.addEventListener('change',function(){amt.value=sel.options[sel.selectedIndex].dataset.amount||amt.value;});}
 document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
 navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy);b.textContent=lang==='fa'?'کپی شد ✓':'Copied ✓';});});
