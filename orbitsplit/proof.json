@@ -1,0 +1,18 @@
+{
+  "network": "testnet",
+  "tx_hash": "c1f7d4d623c4f3edeb022e0d94a42e68e680ed1fc2f57d50db6ab3b94993afae",
+  "ledger": 6490349,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/c1f7d4d623c4f3edeb022e0d94a42e68e680ed1fc2f57d50db6ab3b94993afae",
+  "memo": "clip:demo-001",
+  "split_xlm": {
+    "creator": 70,
+    "editor": 20,
+    "platform": 10
+  },
+  "public_keys": {
+    "payer": "GDQLYID4GHRX7SJ4Z6Q4VEUJJXNKYZY2JBEMU6R7NGRBIL6ZI6JA3RUY",
+    "creator": "GAPRAP7CNVZ6KD5HYZTPRKRXEG34XHLEDK5VIR54RB25TAYSJOVQAIS2",
+    "editor": "GD2VXUUNK6FZB2L5VB67LNA25HLAF4456IQJFXLR3PECUOTST2Z6U422",
+    "platform": "GCU5FQRUFESLU5EPFBDQGNG4XP6QNSH7LQ3MS5DWSOUH3THGKZ56FM2D"
+  }
+}

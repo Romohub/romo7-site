@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrbitSplit — one tip, three payouts, one Stellar transaction</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#0b1020;color:#f2f4ff}
+main{max-width:760px;margin:0 auto;padding:40px 20px}
+h1{font-size:44px;margin:0 0 8px} .sub{color:#aab4e8;font-size:18px;line-height:1.5}
+.card{background:#151b33;border:1px solid #2a3464;border-radius:16px;padding:22px;margin:22px 0}
+label{display:block;margin:14px 0 6px;color:#aab4e8}
+input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #2a3464;background:#0b1020;color:#fff;font-size:18px}
+.row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #232b52;font-size:19px}
+.row b{color:#ffd200}.note{color:#aab4e8;line-height:1.6}code{color:#ffd200}
+</style></head><body><main>
+<h1>OrbitSplit 🛰️</h1>
+<p class="sub">A fan tips a clip. One Stellar transaction splits it between
+creator, editor and platform — with the clip ID in the memo.
+No spreadsheet. No “trust me”. The receipt is the transaction.</p>
+
+<div class="card">
+<label>Tip amount (XLM)</label>
+<input id="amt" type="number" value="100" min="0" step="1">
+<label>Clip ID (goes in the transaction memo)</label>
+<input id="clip" type="text" value="clip:demo-001">
+<div class="row"><span>Creator · 70%</span><b id="c"></b></div>
+<div class="row"><span>Editor · 20%</span><b id="e"></b></div>
+<div class="row"><span>Platform · 10%</span><b id="p"></b></div>
+<p class="note">Memo: <code id="memo"></code> · Operations: 3 payments, 1 transaction, 1 fee.</p>
+</div>
+
+<div class="card"><h2>How it runs</h2>
+<p class="note">Testnet proof script: <code>python proof_testnet.py</code><br>
+It creates throwaway testnet accounts, funds them with Friendbot, and submits
+the 70/20/10 split as a single multi-operation transaction.
+Secrets stay in memory only. Public keys and the transaction hash are written
+to <code>proof.json</code> for judges to verify.</p>
+<p class="note">Built for Romo7 Studio's clipping workflow, where every clip
+already has an ID, a creator and an editor — OrbitSplit just makes the money
+follow the same split, in public.</p></div>
+<script>
+const f=n=>n.toFixed(2)+" XLM";
+function upd(){const a=parseFloat(document.getElementById('amt').value)||0;
+c.textContent=f(a*.7);e.textContent=f(a*.2);p.textContent=f(a*.1);
+memo.textContent=document.getElementById('clip').value;}
+amt.oninput=clip.oninput=upd;upd();
+</script></main></body></html>
