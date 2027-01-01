@@ -9,7 +9,7 @@
 
 ## Services
 
-- [AI Clipping for Web3 Creators](https://romo7.tech/en/collaborate.html): long-form video cut into short clips people actually watch — hook in the first two seconds, burned-in captions, zoom on the payoff. Pilot $100 (4 clips, 48 hours) · Pack $300 (12 clips) · Monthly $600 (12 clips a month, priority queue).
+- [AI Clipping for Web3 Creators](https://romo7.tech/en/collaborate.html): long-form video cut into short clips people actually watch — hook in the first two seconds, burned-in captions, zero zooms. Sample Clip $0 (1 free clip to evaluate fit) · Starter $199/mo (8 clips/mo, 1 show, X & YouTube Shorts) · Growth $449/mo (20 clips/mo, X, YouTube Shorts, Instagram Reels & TikTok) · Custom Studio from $799/mo (35+ clips/mo, multi-show or priority turnaround).
 - [Creative AI Ad](https://romo7.tech/en/collaborate.html): a 10–15 second vertical ad for your product. From $120.
 - [Research Sprint](https://romo7.tech/en/collaborate.html): one focused question, answered with traceable sources and practical next steps. $75 fixed pilot.
 - [Persian AI QA](https://romo7.tech/en/ai-qa.html): structured testing of Persian chatbots and RAG systems, with severity ratings and a written retest. From $79 pilot. Proof: PAIB — Persian AI Benchmark, 48 benchmark cases.
