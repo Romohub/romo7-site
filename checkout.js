@@ -126,7 +126,7 @@ if(window.__r7track)window.__r7track('checkout_order_created');
 if(tx)runVerify().then(finish);else finish();
 });
 var sel=form.querySelector('[name=package]'),amt=form.querySelector('[name=amount]');
-if(new URLSearchParams(location.search).get('service')==='clipping'&&sel){sel.selectedIndex=0;if(amt)amt.value='100';}
+if(new URLSearchParams(location.search).get('service')==='clipping'&&sel){sel.selectedIndex=0;if(amt)amt.value=sel.options[sel.selectedIndex].dataset.amount||amt.value;}
 if(sel&&amt){sel.addEventListener('change',function(){amt.value=sel.options[sel.selectedIndex].dataset.amount||amt.value;});}
 document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
 navigator.clipboard&&navigator.clipboard.writeText(b.dataset.copy);b.textContent=lang==='fa'?'کپی شد ✓':'Copied ✓';});});
