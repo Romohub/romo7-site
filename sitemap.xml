@@ -119,4 +119,11 @@
     <loc>https://romo7.tech/atlas/</loc>
     <lastmod>2026-10-21</lastmod>
   </url>
-<url><loc>https://romo7.tech/en/privacy.html</loc></url><url><loc>https://romo7.tech/fa/privacy.html</loc></url></urlset>
+<url><loc>https://romo7.tech/en/privacy.html</loc></url><url><loc>https://romo7.tech/fa/privacy.html</loc></url>
+  <url>
+    <loc>https://romo7.tech/en/clipping.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romo7.tech/en/clipping.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://romo7.tech/en/clipping.html" />
+  </url>
+</urlset>
